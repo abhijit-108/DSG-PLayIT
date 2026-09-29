@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Version-v2.1.6-9D4EDD?style=for-the-badge" alt="Version" />
+  <img src="https://img.shields.io/badge/Version-v3.0.0-9D4EDD?style=for-the-badge" alt="Version" />
   <img src="https://img.shields.io/badge/Platform-Android-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Platform" />
   <img src="https://img.shields.io/badge/Kotlin-2.3.20-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin" />
   <img src="https://img.shields.io/badge/Compose-Material_3-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white" alt="Compose" />
@@ -20,27 +20,22 @@
 
 ## ✨ Features
 
-- **Intuitive Gestures**: Vertical swipe for Volume (right) & Brightness (left), horizontal swipe seek, double-tap to skip, and hold for 2x speed.
-- **Hardware-Accelerated Playback**: Powered by AndroidX Media3 ExoPlayer supporting H.264, H.265 (HEVC), VP9, AV1, MKV, MP4, WebM, and more.
-- **Audio & Subtitle Switching**: Multi-track audio selection with clean language labels and embedded/external subtitle support.
-- **Modern Glassmorphic Controls**: Clean translucent player controls, vibrant gradient play button, and 3dp slimline seek bar.
-- **Aspect Ratio Modes**: Quick toggle between Fit to Screen, Crop / Zoom, and Stretch with top-right on-screen HUD indicator and saved preferences.
-- **Folder Media Library**: Auto-scans local storage, groups videos into folders, and displays file size chip badges with enlarged thumbnails.
-- **In-App GitHub Updater**: Built-in update checker with changelog display and live APK download progress.
-- **Picture-in-Picture (PiP)**: Native floating mini-player when leaving the app.
+- **Gesture Controls**: Edge swipe for volume/brightness, horizontal scrub seeking, double-tap skip, and hold for 2x speed.
+- **Hardware Playback**: AndroidX Media3 ExoPlayer with broad format & codec support (HEVC, AV1, VP9, MKV, MP4).
+- **Audio & Subtitles**: Multi-track audio and embedded/external subtitle switching with clean language tags.
+- **Folder Library & Privacy**: Auto-scanning, folder hiding, video info chips, and instant cached thumbnail loading.
+- **Modern Glassmorphic UI**: Translucent controls, 3dp precision seekbar, AMOLED Pure Black mode, and adaptive splash screen.
+- **Aspect Ratio HUD**: One-tap toggle between Fit, Crop/Zoom, and Stretch with on-screen indicator.
+- **Picture-in-Picture**: Seamless floating mini-player for multitasking.
+- **In-App Updater**: Direct GitHub update checks with changelog preview and APK downloads.
 
 ---
 
 ## 🛠️ Tech Stack
 
-| Component | Technology |
-| :--- | :--- |
-| **Language** | Kotlin 2.3.20 |
-| **UI Framework** | Jetpack Compose (Material 3) |
-| **Media Engine** | AndroidX Media3 ExoPlayer 1.5.1 |
-| **Image Loading** | Coil Compose (Video Frame Decoder) |
-| **Architecture** | MVVM + StateFlow + Coroutines |
-| **Compatibility** | Android 8.0 (API 26) - Android 16 (API 36) |
+- **Media Engine**: AndroidX Media3 ExoPlayer (HW-accelerated H.265/HEVC, VP9, AV1)
+- **Thumbnail Pipeline**: Coil Video Frame Decoder + WebP disk cache
+- **Target OS**: Android 8.0 (API 26) – Android 16 (API 36)
 
 ---
 
@@ -54,6 +49,11 @@ Download the latest APK directly from the repository:
 ---
 
 ## 📋 Changelog
+
+### `v 3.0.0`
+- **Folder Privacy & Hiding**: Added the ability to hide folders from the media library to keep your library clean and private videos tucked away.
+- **Adaptive Splash Screen**: Fixed cold launch splash screen defaulting to a blinding white screen in dark mode; splash background now seamlessly adapts to system Dark and Light themes.
+- **Gesture Control Fixes & Polishing**: Resolved gesture detection and touch conflict issues, delivering ultra-fluid and reliable controls for volume, brightness, and seek scrubbing.
 
 ### `v 2.1.6`
 - **Video Card Redesign**: File size in a dedicated chip badge, larger thumbnails, and high-contrast date & time on a separate line.
@@ -75,9 +75,3 @@ Download the latest APK directly from the repository:
 - **Track Sanitization**: Cleaned audio and subtitle language tags.
 - **Picture-in-Picture (PiP)**: Background floating player support.
 - **Brand Identity**: Updated app logo and purple neon theme.
-
----
-
-## 📄 License
-
-This project is licensed under the [MIT License](LICENSE).

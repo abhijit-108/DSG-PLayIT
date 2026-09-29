@@ -1,9 +1,9 @@
 {
-  "versionCode": 2,
-  "versionName": "2.2.2",
-  "title": "DSG PLayIT v2.2.2",
-  "releaseDate": "2026-09-10",
-  "changelog": "- Ultra-fast hardware-accelerated folder & video thumbnail loading via Android ContentResolver\n- Persistent WebP disk caching for instantaneous thumbnail retrieval (<1ms) on scroll\n- Instant keyframe sync seeking (OPTION_CLOSEST_SYNC) eliminating slow video demuxing\n- Throttled background decoder concurrency keeping UI scrolling locked at 60/120 FPS\n- Reduced thumbnail memory footprint by 50% using optimized RGB_565 bitmaps\n- Fixed UI freeze and unresponsiveness when browsing large video folders",
+  "versionCode": 3,
+  "versionName": "3.0.0",
+  "title": "DSG PLayIT v3.0.0",
+  "releaseDate": "2026-09-29",
+  "changelog": "- Added Folder Privacy & Hiding feature to conceal folders from the media library\n- Adaptive splash screen: fixed white screen on launch to adapt seamlessly to Light & Dark modes\n- Fixed gesture control issues for ultra-responsive swipe seeking, volume, and brightness",
   "downloadUrl": "https://raw.githubusercontent.com/abhijit-108/DSG-PLayIT/main/app-debug.apk",
-  "apkSizeBytes": 24931391
+  "apkSizeBytes": 24840896
 }
