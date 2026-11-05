@@ -1,9 +1,9 @@
 {
-  "versionCode": 3,
-  "versionName": "3.0.0",
-  "title": "DSG PLayIT v3.0.0",
-  "releaseDate": "2026-09-29",
-  "changelog": "- Added Folder Privacy & Hiding feature to conceal folders from the media library\n- Adaptive splash screen: fixed white screen on launch to adapt seamlessly to Light & Dark modes\n- Fixed gesture control issues for ultra-responsive swipe seeking, volume, and brightness",
+  "versionCode": 4,
+  "versionName": "4.0.0",
+  "title": "DSG PLayIT v4.0.0",
+  "releaseDate": "2026-11-05",
+  "changelog": " ios redesign",
   "downloadUrl": "https://raw.githubusercontent.com/abhijit-108/DSG-PLayIT/main/app-debug.apk",
   "apkSizeBytes": 24840896
 }
