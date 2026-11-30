@@ -50,6 +50,13 @@ Download the latest APK directly from the repository:
 
 ## 📋 Changelog
 
+### `v 4.0.2`
+- **Live Video Scrubbing Preview**: Added real-time main-player frame preview (`CLOSEST_SYNC` during drag, `EXACT` on release) for both the seek bar and horizontal swipe-to-seek.
+- **Screen Lock Controls**: Added a **Lock** quick-action pill in the player overlay to disable accidental taps/gestures with a tap-to-unlock floating pill.
+- **Cumulative Double-Tap Seek**: Rapid consecutive double-taps on the same side now accumulate (`+10s`, `+20s`, `+30s` / `-10s`, `-20s`).
+- **External Subtitle Picker**: Added a **Load File** option in the subtitle selector to load sidecar `.srt`, `.vtt`, `.ass`/`.ssa`, and `.ttml` subtitle files.
+- **Brightness & Seekbar Polish**: Initialized vertical brightness swipes from the current system screen brightness and used tabular numerals (`tnum`) on seek-bar timestamps to prevent width jitter.
+
 ### `v 4.0.1`
 - **Adaptive Launcher Icons & Branding**: Updated app logo, adaptive foreground/round launcher icons, and splash/window background colors.
 - **Dynamic Theme & System Bars**: Added Light, Dark, and AMOLED Pure Black themes with matching status and navigation bar icons.

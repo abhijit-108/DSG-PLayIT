@@ -1,9 +1,9 @@
 {
   "versionCode": 4,
-  "versionName": "4.0.1",
-  "title": "DSG PLayIT v4.0.1",
+  "versionName": "4.0.2",
+  "title": "DSG PLayIT v4.0.2",
   "releaseDate": "2026-11-30",
-  "changelog": "- Updated app logo and adaptive launcher icons\n- Dynamic Light, Dark, and AMOLED Pure Black themes with synced system bar icons\n- Adaptive 2-column tablet/split-view grid and optional Compact Video List mode\n- Fixed volume/brightness HUD percentage jitter with tabular numerals\n- Top-right live Time & Battery player HUD overlay and playback error banner",
+  "changelog": "- Live main-player video frame preview while scrubbing the seek bar or swiping horizontally\n- Player Screen Lock toggle with tap-to-unlock floating pill\n- Cumulative rapid double-tap seek counter (+10s, +20s, +30s)\n- External subtitle file picker (.srt, .vtt, .ass/.ssa, .ttml) in Track Selection dialog\n- Smooth initial brightness swipe from current system brightness & jitter-free tabular seekbar timestamps",
   "downloadUrl": "https://raw.githubusercontent.com/abhijit-108/DSG-PLayIT/main/app-debug.apk",
-  "apkSizeBytes": 24087410
+  "apkSizeBytes": 24103794
 }
