@@ -50,6 +50,13 @@ Download the latest APK directly from the repository:
 
 ## 📋 Changelog
 
+### `v 4.0.1`
+- **Adaptive Launcher Icons & Branding**: Updated app logo, adaptive foreground/round launcher icons, and splash/window background colors.
+- **Dynamic Theme & System Bars**: Added Light, Dark, and AMOLED Pure Black themes with matching status and navigation bar icons.
+- **Adaptive Tablet Grid & Compact List**: Added 2-column grid layout on tablet/wide screens and a Compact Video List toggle in Settings.
+- **Gesture HUD Stability**: Fixed volume and brightness HUD percentage jitter using tabular numerals (`tnum`).
+- **Player Overlays & Playback Reliability**: Added a toggleable top-right live Time & Battery HUD overlay, playback error banner, and HW/SW decoder fallback.
+
 ### `v 3.0.0`
 - **Folder Privacy & Hiding**: Added the ability to hide folders from the media library to keep your library clean and private videos tucked away.
 - **Adaptive Splash Screen**: Fixed cold launch splash screen defaulting to a blinding white screen in dark mode; splash background now seamlessly adapts to system Dark and Light themes.
